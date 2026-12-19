@@ -14,6 +14,7 @@ Governance work covers **GuvFlow**, regulatory and standards mappings, ISO/IEC 4
 
 - [GuvFlow flagship case study](projects/guvflow-flagship-case-study.md)
 - [GuvFlow overview](projects/guvflow-overview.md)
+- [Invoice Governance Lab — synthetic demonstrator](projects/invoice-governance-lab.md)
 - [Control mappings](control-mappings/)
 - [Evidence-first governance example](examples/anonymized-evidence-to-decision.md)
 - [AI Governance Control Stack](publications/ai-governance-control-stack.md)
@@ -38,6 +39,7 @@ Safety work covers **agentic authority-boundary evaluation, approval-gate testin
 |---|---|---|---|
 | [🟡 Agentic AI Authority & Approval-Gate Evaluation — In Development](projects/agentic-ai-authority-eval.md) | Designing an agentic AI safety evaluation for authority boundaries, approval gates, escalation, revocation, and evidence integrity | [Current project page](projects/agentic-ai-authority-eval.md) and [10-case reference dataset](projects/cases_v0.1.jsonl) | Current Vista AI Policy project; no completed benchmark or production-performance claim. |
 | [GuvFlow](projects/guvflow-flagship-case-study.md) | Governance workflow, control-mapping, and evaluation design; sanitized test scenarios and review rubric | [Product site](https://www.guvflow.com), [audit pathway](https://www.guvflow.com/audit), and [demo](media/guvflow-public-demo.mp4) | Public materials do not verify private implementation, customer evidence, or measured performance. |
+| [Invoice Governance Lab](projects/invoice-governance-lab.md) | Process-first demonstration design, synthetic scenario coverage, human oversight and public decision explanations | Sanitized project summary; local scenario and disclosure checks | Public website release pending. No live AI, real payments, production-effectiveness claim or private implementation is published here. |
 | [SME assessment and explainability](projects/explainability-sme-flagship-case-study.md) | Staged assessment approach connecting maturity, evidence, human oversight, remediation, and re-evaluation | [Public research reference](https://arxiv.org/abs/2604.03262) and synthetic evidence-to-decision example | Participant findings, full instruments, and confidential records are excluded. |
 | [AI adoption and leadership](projects/cybersecurity-ai-adoption.md) | Adoption strategy, value/risk criteria, operating-model analysis, and governance recommendations | Public-safe academic case study and linked methodology | Scenario and projections must not be read as measured client outcomes. |
 
